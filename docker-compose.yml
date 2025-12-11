@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  dex-price-bot:
+    build: .
+    container_name: dex_price_bot
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}

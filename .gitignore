@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.cursor/
+venv/
+.venv/
+data/
+results/
+backtest_result.png
+strategy.json
+
